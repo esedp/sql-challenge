@@ -40,7 +40,6 @@ Foi implementada uma função simples chamada `get_product_by_id`, responsável 
     
 -   Retornar o resultado encontrado
     
-
 ----------
 
 ### 4. Conversão dos dados para JSON
